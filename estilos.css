@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Pacifico&display=swap');
+h1{
+    font-family: "Pacifico", cursive;
+    font-size: 50px;
+    color: #D2691E;
+    text-align: center;
+}
+h2{
+    font-family: "Caveat", cursive;
+    font-size: 30px;
+    color: #00008B;
+}
+h3{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    color:  #008B8B;
+}
+p,li{
+    font-family: Arial, Helvetica, sans-serif;
+}
+a:visited{
+    color: grey;
+}
+a:hover{
+    font-weight: bold;
+    color: red;
+}
+a:active{
+    color: green;
+}
+table{
+    width: 33%;
+    margin: auto;
+}
+table,td ,th {
+    border: 1px solid brown;
+    border-collapse: collapse;
+    background-color: antiquewhite;
+}
+body {background-image: url(https://media.istockphoto.com/id/487125438/es/foto/herramientas-manuales.jpg?s=612x612&w=0&k=20&c=_HfrLefvKNmBBNLrkyyLgdLLD6YamgyBrp5NS0zPMxM=);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-attachment: fixed;
+        background-size: cover;
+        }
